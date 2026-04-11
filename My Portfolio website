@@ -1,0 +1,148 @@
+# 🌐 Kaviyarasu - Developer Portfolio
+
+A modern, responsive **personal portfolio website** built using HTML, CSS, and JavaScript.
+This portfolio showcases my skills, projects, and contact information with a clean UI and smooth user experience.
+
+---
+
+## 🚀 Features
+
+* ✨ Responsive design (Mobile + Desktop)
+* 🌙 Dark/Light theme toggle
+* 🎯 Smooth scrolling navigation
+* 💼 Projects showcase section
+* 📊 Skills progress bars
+* 📬 Contact form (EmailJS integration)
+* 🔗 Social media links
+* 📈 GitHub stats integration
+
+---
+
+## 🛠️ Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+* Font Awesome
+* Google Fonts
+* EmailJS
+
+---
+
+## 📁 Project Structure
+
+```
+portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+├── assets/
+│   ├── images/
+│   └── icons/
+└── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+```
+git clone https://github.com/your-username/portfolio.git
+```
+
+2. Navigate to project folder:
+
+```
+cd portfolio
+```
+
+3. Open `index.html` in your browser
+
+---
+
+## 📬 Contact Form Setup (EmailJS)
+
+1. Create account at https://www.emailjs.com/
+2. Create a service and template
+3. Replace your credentials in `script.js`:
+
+```js
+emailjs.init("YOUR_PUBLIC_KEY");
+emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", formData);
+```
+
+---
+
+## 📌 Important Fixes (from your code)
+
+* ❌ Local resume path will not work:
+
+```
+c:\Users\kavi\Downloads\kavi resume.pdf.pdf
+```
+
+✅ Use relative path:
+
+```
+assets/resume.pdf
+```
+
+---
+
+* ❌ Incorrect HTML tag:
+
+```
+<Kaviyarasu class="M"></Kaviyarasu>
+```
+
+✅ Remove or replace with valid tag:
+
+```
+<h1>Kaviyarasu</h1>
+```
+
+---
+
+* ❌ LinkedIn link missing `https://`
+
+✅ Fix:
+
+```
+https://www.linkedin.com/in/kaviyarasu-m-459042373
+```
+
+---
+
+## 🌍 Live Demo
+
+👉 (Add your deployed link here)
+
+---
+
+## 📸 Screenshots
+
+(Add screenshots here if needed)
+
+---
+
+## 🙋‍♂️ About Me
+
+Hi, I'm **Kaviyarasu** 👋
+A passionate **Full Stack Developer** focused on building modern web applications and user-friendly interfaces.
+
+---
+
+## 📄 License
+
+This project is open-source and free to use.
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
+
+---
